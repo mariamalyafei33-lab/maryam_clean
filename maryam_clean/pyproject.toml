@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maryam_clean"
+version = "0.1.0"
+description = "مكتبة مريم لتنظيف وتجهيز البيانات العربية والعالمية - طُوّرت في تعز، الحوبان، سوفتيل، اليمن (8/12/2026)"
+authors = [
+    { name = "مريم أحمد حاتم" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "pandas"
+]
